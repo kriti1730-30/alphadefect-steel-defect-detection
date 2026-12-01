@@ -10,7 +10,6 @@ those features to a five-model tree ensemble.
 
 | | |
 |---|---|
-| **Live demo** | [huggingface.co/spaces/kritik2430/alphadefect-steel-defect-detection](https://huggingface.co/spaces/kritik2430/alphadefect-steel-defect-detection) |
 | **Model** | [huggingface.co/kritik2430/alphadefect-steel-defect-detection](https://huggingface.co/kritik2430/alphadefect-steel-defect-detection) (6.7 MB, also in [`models/`](models)) |
 | **Out-of-fold PR-AUC** | **0.451** ensemble (0.40–0.43 per model; 5.1 % of coils are defective) |
 | **Out-of-fold ROC-AUC** | **0.895** |
