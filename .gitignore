@@ -1,0 +1,10 @@
+# Hackathon data is not redistributed: place the CSVs in data/ yourself
+data/*.csv
+data/*.parquet
+outputs/
+catboost_info/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.gradio/

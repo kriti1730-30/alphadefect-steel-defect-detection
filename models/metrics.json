@@ -1,0 +1,48 @@
+{
+  "pipeline": "Final_Pipeline_Physics_v6_Corrected (physics features + SHAP top-50 + transductive manifold)",
+  "train_rows": 1419,
+  "train_positives": 73,
+  "test_rows": 339,
+  "selected_features": 50,
+  "oof_pr_auc": {
+    "lgbm": 0.4274,
+    "xgb": 0.4167,
+    "cat": 0.4246,
+    "rf": 0.4047,
+    "et": 0.4095
+  },
+  "oof_roc_auc": {
+    "lgbm": 0.8671,
+    "xgb": 0.8642,
+    "cat": 0.8947,
+    "rf": 0.8881,
+    "et": 0.8933
+  },
+  "blend_weights": {
+    "lgbm": 0.2052,
+    "xgb": 0.2001,
+    "cat": 0.2038,
+    "rf": 0.1943,
+    "et": 0.1966
+  },
+  "oof_blend_pr_auc": 0.451,
+  "oof_blend_roc_auc": 0.8945,
+  "refit_iterations": {
+    "lgbm": 364,
+    "xgb": null,
+    "cat": 117,
+    "rf": null,
+    "et": null
+  },
+  "decision_threshold": 0.9457,
+  "threshold_rule": "maximises out-of-fold F1 on the training coils",
+  "oof_at_threshold": {
+    "precision": 0.4853,
+    "recall": 0.4521,
+    "f1": 0.4681
+  },
+  "test_coils_flagged_by_refit_model": 18,
+  "competition_submission": "top 210 of 339 test coils by CV ensemble (submissions/submission_v6_model_top210.csv)",
+  "refit_vs_cv_top210_overlap": 0.9667,
+  "seconds": 255.1
+}
